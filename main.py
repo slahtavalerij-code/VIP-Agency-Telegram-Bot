@@ -71,7 +71,7 @@ conn.commit()
 conn.close()
 
 # Токен твого бота (взято актуальний з твого скриншоту)
-TOKEN = "8869893214 :AAHm-aAwzNAcaQnLTJXgJtkMvtY-Ivk02oU"
+TOKEN = ""
 
 async def main():
     logging.basicConfig(level=logging.INFO)
